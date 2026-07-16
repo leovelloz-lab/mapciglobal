@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+:root {
+  --color-ink: #0b1220;
+  --color-ink-2: #111a2c;
+  --color-ink-3: #1a2540;
+  --color-steel: #47536b;
+  --color-steel-light: #8b96ab;
+  --color-mist: #f3f5f8;
+  --color-paper: #ffffff;
+  --color-accent: #f5821f;
+  --color-accent-dark: #c96912;
+  --color-accent-light: #ffe6cc;
+}
+
+@theme inline {
+  --color-ink: var(--color-ink);
+  --color-ink-2: var(--color-ink-2);
+  --color-ink-3: var(--color-ink-3);
+  --color-steel: var(--color-steel);
+  --color-steel-light: var(--color-steel-light);
+  --color-mist: var(--color-mist);
+  --color-paper: var(--color-paper);
+  --color-accent: var(--color-accent);
+  --color-accent-dark: var(--color-accent-dark);
+  --color-accent-light: var(--color-accent-light);
+  --font-sans: var(--font-inter);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+.container-page {
+  width: 100%;
+  max-width: 80rem;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+}
+
+@media (min-width: 1024px) {
+  .container-page {
+    padding-inline: 2rem;
+  }
+}
+
+.text-balance {
+  text-wrap: balance;
+}
