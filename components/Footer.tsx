@@ -70,6 +70,20 @@ export default function Footer() {
           </div>
         </div>
       </div>
+
+      <div className="border-t border-white/10 bg-ink-2 py-5 text-center">
+        <p className="text-base">
+          <span className="font-bold text-white">Powered by </span>
+          <a
+            href="https://www.gocatalyst.net"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-bold text-blue-400 underline underline-offset-2 hover:text-blue-300"
+          >
+            www.gocatalyst.net
+          </a>
+        </p>
+      </div>
     </footer>
   );
 }
